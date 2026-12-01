@@ -1,0 +1,32 @@
+export declare function parseEnvironment(input: NodeJS.ProcessEnv): {
+    FRONTEND_ORIGIN: string;
+    NODE_ENV: "development" | "test" | "production";
+    PORT: number;
+    SESSION_TTL_DAYS: number;
+    RESET_TOKEN_TTL_MINUTES: number;
+    SMTP_PORT: number;
+    SMTP_HOST?: string | undefined;
+    SMTP_USER?: string | undefined;
+    SMTP_PASSWORD?: string | undefined;
+    SMTP_FROM?: string | undefined;
+    SMTP_SECURE?: "true" | "false" | undefined;
+    JUDGE0_API_URL?: string | undefined;
+    JUDGE0_API_KEY?: string | undefined;
+    JUDGE0_API_HOST?: string | undefined;
+};
+export declare const environment: {
+    FRONTEND_ORIGIN: string;
+    NODE_ENV: "development" | "test" | "production";
+    PORT: number;
+    SESSION_TTL_DAYS: number;
+    RESET_TOKEN_TTL_MINUTES: number;
+    SMTP_PORT: number;
+    SMTP_HOST?: string | undefined;
+    SMTP_USER?: string | undefined;
+    SMTP_PASSWORD?: string | undefined;
+    SMTP_FROM?: string | undefined;
+    SMTP_SECURE?: "true" | "false" | undefined;
+    JUDGE0_API_URL?: string | undefined;
+    JUDGE0_API_KEY?: string | undefined;
+    JUDGE0_API_HOST?: string | undefined;
+};
